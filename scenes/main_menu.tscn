@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://tcfwkey2d7qy"]
+
+[ext_resource type="Script" uid="uid://byecp3w2qooxh" path="res://scripts/main_menu.gd" id="1_ekxnf"]
+[ext_resource type="FontFile" uid="uid://c6q3p1687br3b" path="res://assets/fonts/fontcartgfx.png" id="2_bqqt6"]
+
+[node name="Main Menu" type="Node2D" unique_id=1374367269]
+script = ExtResource("1_ekxnf")
+
+[node name="Button_manager" type="Control" parent="." unique_id=669422469]
+layout_mode = 3
+offset_left = 100.0
+offset_top = 700.0
+offset_right = 140.0
+offset_bottom = 740.0
+scale = Vector2(5, 5)
+
+[node name="Start" type="Button" parent="Button_manager" unique_id=366877697]
+layout_mode = 0
+offset_right = 88.0
+offset_bottom = 24.0
+theme_override_fonts/font = ExtResource("2_bqqt6")
+text = "BEGIN"
+
+[node name="Quit" type="Button" parent="Button_manager" unique_id=1797012261]
+layout_mode = 0
+offset_left = 25.0
+offset_top = 27.0
+offset_right = 61.0
+offset_bottom = 39.0
+theme_override_fonts/font = ExtResource("2_bqqt6")
+theme_override_font_sizes/font_size = 4
+text = "QUIT"
+
+[connection signal="pressed" from="Button_manager/Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="Button_manager/Quit" to="." method="_on_quit_pressed"]
