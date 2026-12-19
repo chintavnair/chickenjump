@@ -1,0 +1,30 @@
+TBJ2 CART
+Hero:
+1 idle1
+2 idle2
+3 run1
+4 run2
+5 run3
+6 run4
+7 jump1
+8 jump2
+9 block1
+A block2
+B block3
+C climb
+D changeDirection
+E throw
+F catch
+G wallSlide
+
+Dragon:
+
+1 idle
+2 flap1
+3 flap2
+4 flap3
+5 flap4
+6 roar/spit
+7 getHit
+8 sleep1
+9 sleep2

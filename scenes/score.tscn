@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bgs7s7ffscwyc"]
+
+[ext_resource type="FontFile" uid="uid://c6q3p1687br3b" path="res://assets/fonts/fontcartgfx.png" id="1_8juob"]
+[ext_resource type="Script" uid="uid://b5waea0j0ix5w" path="res://scripts/score.gd" id="1_bak1h"]
+
+[node name="Score" type="Control" unique_id=40541700]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_bak1h")
+
+[node name="Label" type="Label" parent="." unique_id=1849738111]
+layout_mode = 0
+offset_left = -21.0
+offset_top = -21.0
+offset_right = 27.0
+offset_bottom = 27.0
+theme_override_fonts/font = ExtResource("1_8juob")
+theme_override_font_sizes/font_size = 48
+text = "0"

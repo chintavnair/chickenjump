@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://l2qwat61oeax"
+path="res://.godot/imported/10 Travel.mp3-17437f6a2a58094dbe37ccee0871d715.mp3str"
+
+[deps]
+
+source_file="res://assets/music/picotunes1/10 Travel.mp3"
+dest_files=["res://.godot/imported/10 Travel.mp3-17437f6a2a58094dbe37ccee0871d715.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

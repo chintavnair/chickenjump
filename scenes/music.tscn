@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://d1s42qslstr7u"]
+
+[ext_resource type="AudioStream" uid="uid://cb6pv05uar7mk" path="res://assets/music/misc/chilltown.wav" id="1_3h6ak"]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" unique_id=119331214]
+stream = ExtResource("1_3h6ak")
+autoplay = true
+bus = &"Music"
