@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://bgs7s7ffscwyc" path="res://scenes/score.tscn" id="1_u5sy4"]
 [ext_resource type="PackedScene" uid="uid://nf6dosxg8qe2" path="res://scenes/player.tscn" id="1_uwrxv"]
 [ext_resource type="Texture2D" uid="uid://c6q1ymkx1xt8i" path="res://assets/sprites/TBJ2025_1-1scale_16x16.png" id="1_yqjtg"]
+[ext_resource type="FontFile" uid="uid://c4kkcwuq36dp6" path="res://assets/fonts/fontcartgfx_gold.png" id="3_vtaks"]
 [ext_resource type="PackedScene" uid="uid://dr4mjf375005e" path="res://scenes/platform.tscn" id="4_lbhrr"]
 [ext_resource type="PackedScene" uid="uid://da8mwpih0py5" path="res://scenes/chicken.tscn" id="5_iywne"]
 [ext_resource type="Script" uid="uid://dtv81sc6ki4dn" path="res://scripts/camera_2d.gd" id="8_0tnpc"]
@@ -367,21 +368,22 @@ script = ExtResource("1_gee14")
 
 [node name="Control" type="Control" parent="CanvasLayer" unique_id=486970144]
 layout_mode = 3
-anchor_left = 0.5
-anchor_top = 0.1
-anchor_right = 0.5
-anchor_bottom = 0.1
-offset_right = 40.0
-offset_bottom = 40.0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 
 [node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Control" unique_id=1475570857]
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+grow_horizontal = 2
 
 [node name="Score" parent="CanvasLayer/Control/VBoxContainer" unique_id=40541700 node_paths=PackedStringArray("player") instance=ExtResource("1_u5sy4")]
 layout_mode = 2
 player = NodePath("../../../../Player")
+gold_font = ExtResource("3_vtaks")
 
 [node name="Mid" type="TileMapLayer" parent="." unique_id=116966888]
 tile_map_data = PackedByteArray("AAD6/wAACgAFAAIAAAD7/wAACgAGAAIAAAD8/wAACgAGAAIAAAD9/wAACgAGAAIAAAD+/wAACgAGAAIAAAD//wAACgAGAAIAAAAAAAAACgAGAAIAAAABAAAACgAGAAIAAAACAAAACgAGAAIAAAADAAAACgAGAAIAAAAEAAAACgAGAAIAAAAFAAAACgAHAAIAAAA=")

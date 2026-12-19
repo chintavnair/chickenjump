@@ -8,7 +8,11 @@ var can_launch = true
 
 
 func _on_area_2d_body_entered(body: Node2D) -> void:
+	if body.is_in_group("platform"):
+		queue_free()
+		return
 	if can_launch and body.is_in_group("player"):
+		get_tree().call_group("score", "flash_gold")
 		animated_sprite.play("hurt")
 		hurt_timer.start()
 		hit_sfx.play()

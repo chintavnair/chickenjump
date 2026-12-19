@@ -1,0 +1,25 @@
+[remap]
+
+importer="font_data_image"
+type="FontFile"
+uid="uid://c4kkcwuq36dp6"
+path="res://.godot/imported/fontcartgfx_gold.png-49a1d862b19cad5759ee67a2a83f7eba.fontdata"
+
+[deps]
+
+source_file="res://assets/fonts/fontcartgfx_gold.png"
+dest_files=["res://.godot/imported/fontcartgfx_gold.png-49a1d862b19cad5759ee67a2a83f7eba.fontdata"]
+
+[params]
+
+character_ranges=PackedStringArray("57344-57503", "48-57")
+kerning_pairs=PackedStringArray()
+columns=16
+rows=16
+image_margin=Rect2i(0, 0, 0, 0)
+character_margin=Rect2i(0, 0, 0, 0)
+ascent=0
+descent=0
+fallbacks=[]
+compress=true
+scaling_mode=2
